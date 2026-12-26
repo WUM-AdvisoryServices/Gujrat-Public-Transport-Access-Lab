@@ -1,0 +1,2 @@
+participant_code,route_code,phase,trip_date,destination_zone,transfer_needed,missed_connection,walk_minutes,wait_minutes,trip_result,barrier_code
+GT-01,R1,baseline,2027-02-08,D1,yes,yes,8,16,alternative_mode,direction_confusion
